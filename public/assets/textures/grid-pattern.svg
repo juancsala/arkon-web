@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <!-- Main grid lines -->
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#c8c8d0" stroke-width="0.5" opacity="0.6"/>
+    </pattern>
+    <pattern id="largegrid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <!-- Large grid accent -->
+      <rect width="100" height="100" fill="url(#grid)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#a8a8b8" stroke-width="1" opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#largegrid)"/>
+</svg>

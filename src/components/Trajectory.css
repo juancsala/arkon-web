@@ -1,0 +1,150 @@
+.trajectory {
+  position: relative;
+  overflow: hidden;
+}
+
+.trajectory__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.trajectory__bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.06;
+}
+
+.trajectory__bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--charcoal);
+  opacity: 0.85;
+}
+
+.trajectory__inner { position: relative; z-index: 1; }
+
+.trajectory__header { max-width: 600px; margin-bottom: 4rem; }
+.trajectory__title { margin-bottom: 1.2rem; }
+.trajectory__sub { color: rgba(255,255,255,0.4); }
+
+/* Timeline */
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 5rem;
+  padding-left: 140px;
+}
+
+.timeline__line {
+  position: absolute;
+  left: 100px;
+  top: 12px;
+  bottom: 12px;
+  width: 1px;
+  background: rgba(184, 154, 90, 0.25);
+}
+
+.timeline__item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 3rem;
+  padding-bottom: 2.5rem;
+}
+
+.timeline__item:last-child { padding-bottom: 0; }
+
+.timeline__year-col {
+  position: absolute;
+  left: -140px;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 2px;
+}
+
+.timeline__year {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--gold);
+  white-space: nowrap;
+  min-width: 40px;
+  text-align: right;
+}
+
+.timeline__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 2px solid var(--charcoal);
+  box-shadow: 0 0 0 1px var(--gold);
+  position: absolute;
+  right: -3.9rem;
+}
+
+.timeline__content { flex: 1; }
+
+.timeline__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.01em;
+}
+
+.timeline__desc {
+  font-size: 0.875rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.45);
+}
+
+/* Philosophy */
+.philosophy {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 4rem;
+  align-items: center;
+  padding-top: 4rem;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.philosophy__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.philosophy__title {
+  margin-bottom: 1.5rem;
+  font-style: italic;
+  color: var(--off-white);
+}
+
+.philosophy__text {
+  margin-bottom: 1rem;
+  color: rgba(255,255,255,0.45);
+}
+
+@media (max-width: 900px) {
+  .timeline { padding-left: 100px; }
+  .timeline__year-col { left: -100px; }
+  .timeline__line { left: 68px; }
+
+  .philosophy { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+@media (max-width: 600px) {
+  .timeline { padding-left: 0; }
+  .timeline__year-col { position: static; margin-bottom: 0.5rem; }
+  .timeline__dot { display: none; }
+  .timeline__line { display: none; }
+  .timeline__item { flex-direction: column; gap: 0.25rem; }
+}
